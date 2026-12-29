@@ -5,7 +5,7 @@
 ![Repo Size](https://img.shields.io/github/repo-size/sinspired/CF-Proxy?style=flat-square&color=green)
 ![Cloudflare Workers](https://img.shields.io/badge/Deployed%20on-Cloudflare%20Workers-orange?style=flat-square&logo=cloudflare)
 
-**基于 Cloudflare Workers 的极简通用代理服务**
+**基于 Cloudflare Workers 的极简通用代理服务**<!-- Cloudflare deployment -->
 
 *跨越边界，访问任意 URL*
 
